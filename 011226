@@ -1,0 +1,7 @@
+Erik, existe alguma restrição de negócio que impeça os usuários com perfil INTERNAL de abrir tickets de suporte pela página de consórcio?
+
+Pergunto porque, se cadastrássemos esses usuários com o perfil SELLER, mesmo sem um dealer vinculado, eles poderiam visualizar as opções de contratar/acompanhar e de suporte, reaproveitando a estrutura que já temos.
+
+Caso a restrição ao suporte seja imprescindível, precisaríamos criar um novo perfil do nosso lado (DynamoDB) e implementar um controle de acesso aos demais endpoints, permitindo apenas as funcionalidades de contratar/acompanhar.
+
+Queria entender se essa restrição é realmente necessária antes de seguirmos com essa implementação.
