@@ -1,0 +1,8 @@
+export SSH_AUTH_SOCK="$HOME/.ssh/agent.sock"
+
+if ! ssh-add -l >/dev/null 2>&1; then
+    if [ ! -S "$SSH_AUTH_SOCK" ]; then
+        ssh-agent -a "$SSH_AUTH_SOCK" >/dev/null
+    fi
+    ssh-add ~/.ssh/id_ed25519
+fi
